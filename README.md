@@ -43,7 +43,7 @@ I build **full-stack products**, **ML systems**, and **embedded hardware** — f
 | **[axiom-ui](https://github.com/atharvax28/axiom-ui)** | Copy-paste React components — an accessible SVG choropleth of India + a responsive serpentine timeline, shipped via a shadcn registry | React · TypeScript | — |
 | **[Axiom Design Studio](https://github.com/atharvax28/axiomdesignstudio)** | Studio site with a Lighthouse-tuned build (98+ desktop), custom motion, and an interactive India operations map | Next.js · Motion · Lenis | [Site ↗](https://axiomdesignstudio.vercel.app) |
 | **[mitali.io](https://github.com/atharvax28/mitali.io)** | Product / portfolio site built on a Radix + Tailwind design system | React · Vite · shadcn/ui | [Site ↗](https://mitali-io.vercel.app) |
-| **[VRI Cred](https://github.com/atharvax28/vri.cred)** | AI-powered SME credit-intelligence layer — risk scoring with XGBoost + SHAP explainability | Python · ML | [Demo ↗](https://vricred1.netlify.app) |
+| **[VRI Cred](https://github.com/atharvax28/vri-cred)** | AI-powered SME credit-intelligence layer — risk scoring with XGBoost + SHAP explainability | Python · ML | [Demo ↗](https://vricred1.netlify.app) |
 | **[ATH Framework](https://github.com/atharvax28/ath-framework)** ⭐ | A structured personal knowledge system unifying tools & workflows across security, AI, cloud, and engineering | JS · Docs | [Site ↗](https://ath-framework.vercel.app) |
 | **[awesome-claude-skills](https://github.com/atharvax28/awesome-claude-skills)** ⭐ | A curated, documented catalog of Claude skills with an installer | Python · Markdown | — |
 
