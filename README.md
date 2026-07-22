@@ -2,11 +2,11 @@
 
 # Hi, I'm Atharva Tayade 👋
 
-### Electrical Engineer × Software Builder
+### Curious × Software Builder
 
 I build **full-stack products**, **ML systems**, and **embedded hardware** — from React front-ends and Python data pipelines to ESP32 firmware and solar power electronics.
 
-📍 Mumbai, India  ·  🎓 B.E. Electrical Engineering (2026)  ·  🌐 [Portfolio](https://atharvax1.vercel.app)
+📍 Mumbai, India  ·  🎓 B.E. Software Engineering  ·  🌐 [Portfolio](https://atharvax1.vercel.app)
 
 <br/>
 
